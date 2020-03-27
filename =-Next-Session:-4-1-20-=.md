@@ -1,0 +1,1 @@
+He today who sheds his blood with me shall be my brother!
