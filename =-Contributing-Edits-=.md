@@ -1,4 +1,4 @@
-If you are interested in suggesting edits, please do the following:
+If you are interested in contributing edits to this repository, please do the following:
 * Fork this repository
 * Commit your edits to the fork
 * Submit a Pull Request with your edits
