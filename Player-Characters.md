@@ -21,5 +21,5 @@ Use the following table to guide the money you have available for your character
 * TODO
 
 Use the following sheet to purchase magical items:
-* (Sane Magic Item Prices)[https://drive.google.com/file/d/0B8XAiXpOfz9cMWt1RTBicmpmUDg/view?usp=sharing]
+* [Sane Magic Item Prices](https://drive.google.com/file/d/0B8XAiXpOfz9cMWt1RTBicmpmUDg/view?usp=sharing)
 
