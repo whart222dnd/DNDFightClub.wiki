@@ -20,7 +20,7 @@
 **How**
 
 * We will announce the level-of-difficulty a week in advance (e.g. let's play 5-th level characters).
-* We'll use standardized builds ([see here](/Player-Characters))
+* We'll use standardized builds ([see here](whart222dnd/DNDFightClub/wiki/Player-Characters))
 
 
 # Rules of _DND Fight Club_
