@@ -1,26 +1,26 @@
 # Welcome to _DND Fight Club_!
 
-## Who
+### Who
 
 If you have to ask, it's not you.
 
-## What
+### What
 
 A series of regular, short one-shot DND sessions.
 
-## Where
+### Where
 
 TBD
 
-## When
+### When
 
 _DND Fight Club_ happens every other Wednesday night, 7-9pm ET.
 
-## Why
+### Why
 
 The idea is to have fun learning the ins-and-outs of DND 5e.  We'll host single-combat sessions that allow you to (1) play high level characters, (2) play a wide range of races/classes/multi-classes, (3) learn about unusual rules and spells, (4) try out unusual monsters, (5) explore more effective ways to DM combats (e.g. knowledge checks for monster abilities), etc.
 
-## How
+### How
 
 * We the level-of-difficulty a week in advance (e.g. let's play 5-th level characters).
 * We'll use standardized builds (details below)
