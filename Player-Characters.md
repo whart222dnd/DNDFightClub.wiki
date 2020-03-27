@@ -5,10 +5,10 @@ You can build a custom character or use a pre-made character.  See below for gui
 ## Building a Custom Character
 
 Let's use the following guidelines for developing custom, high-level characters:
-* Use a standard race from the Players Handbook
+* Use these source books for races and classes
+  * Players Handbook
+  * Xanthar's Guide
 * 27-point ability buy
-* X GP/level
-* Standard magic item costs
 
 ## Pre-made Character Sheets
 
