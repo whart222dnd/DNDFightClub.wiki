@@ -1,6 +1,6 @@
 # Player Characters
 
-No, you don't get to bring OP characters to _DND Fight Club_.  You can build a custom character or use a pre-made character.  See below for guidelines and references.
+You can build a custom character or use a pre-made character.  See below for guidelines and references.
 
 ## Building a Custom Character
 
@@ -10,7 +10,7 @@ Let's use the following guidelines for developing custom, high-level characters:
 * X GP/level
 * Standard magic item costs
 
-## Premade Character Sheets
+## Pre-made Character Sheets
 
 * [dungeonsmaster.com](https://dungeonsmaster.com/pre-generated-character-library-dndnext/)
 * [digitaldungeonmaster.com](http://www.digitaldungeonmaster.com/pre-made-dd-5e-character-sheets.html)
