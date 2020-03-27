@@ -1,4 +1,4 @@
-# Welcome to **DND Fight Club**!
+# Welcome to _DND Fight Club_!
 
 ## Who
 
@@ -14,7 +14,7 @@ TBD
 
 ## When
 
-**DND Fight Club** happens every other Wednesday night, 7-9pm ET.
+_DND Fight Club_ happens every other Wednesday night, 7-9pm ET.
 
 ## Why
 
@@ -26,7 +26,7 @@ The idea is to have fun learning the ins-and-outs of DND 5e.  We'll host single-
 * We'll use standardized builds (details below)
 
 
-# Rules of **DND Fight Club**
+# Rules of _DND Fight Club_
 
 1. You do not talk about _DND Fight Club_!
 2. No whining when your PC dies.
